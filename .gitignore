@@ -1,0 +1,13 @@
+.env
+cookie.txt
+candidate-profile.md
+node_modules/
+dist/
+state/
+cache/
+reports/
+logs/
+wellfound.json
+probe-*.mts
+*.tmp
+.DS_Store

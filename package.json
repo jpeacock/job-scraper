@@ -1,0 +1,25 @@
+{
+  "name": "job-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "tsx src/scraper.ts",
+    "scrape:dry": "tsx src/scraper.ts --dry-run",
+    "fetch": "tsx src/scraper.ts fetch",
+    "assess": "tsx src/scraper.ts assess",
+    "report": "tsx src/scraper.ts report",
+    "email": "tsx src/scraper.ts email",
+    "test:assessment": "tsx src/assess-fixtures.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^7.8.0",
+    "playwright": "^1.62.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "tsx": "^4.19.4",
+    "typescript": "^5.7.3"
+  }
+}
